@@ -1,6 +1,6 @@
 site_name: EasySweeps
 site_description: A CLI tool for automating Weights & Biases sweeps across multiple GPUs.
-repo_url: https://github.com/YanivDorGalron/wandb_sweep_automation
+repo_url: https://github.com/OliverNyx/auto-wandb-sweeps
 edit_uri: edit/main/docs/
 
 theme:

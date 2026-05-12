@@ -40,12 +40,11 @@ setup(
             "ez=easysweeps.cli:cli",
         ],
     },
-    author="Yaniv Galron",
-    author_email="yanivdorgalron@gmail.com",  # Add your email /
+    author="olivernyx",
     description="A tool for automating Weights & Biases sweep creation and management",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/YanivDorGalron/easysweeps",  # Add your repository URL
+    url="https://github.com/OliverNyx/auto-wandb-sweeps",
     classifiers=[
         "Development Status :: 4 - Beta",
         "Intended Audience :: Science/Research",
@@ -62,7 +61,7 @@ setup(
     python_requires=">=3.7",
     keywords="wandb, sweeps, machine learning, automation",
     project_urls={
-        "Bug Reports": "https://github.com/YanivDorGalron/easysweeps/issues",
-        "Source": "https://github.com/YanivDorGalron/easysweeps",
+        "Bug Reports": "https://github.com/OliverNyx/auto-wandb-sweeps/issues",
+        "Source": "https://github.com/OliverNyx/auto-wandb-sweeps",
     },
 ) 

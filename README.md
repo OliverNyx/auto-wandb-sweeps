@@ -1,21 +1,8 @@
-<div align="center">
-  <img src="docs/assets/header.png" width="100%" alt="EasySweeps Header"/>
+## EasySweeps
 
-  <p align="center">
-    <a href="https://badge.fury.io/py/easysweeps"><img src="https://badge.fury.io/py/easysweeps.svg" alt="PyPI version" height="18"></a>
-    <a href="https://pepy.tech/project/easysweeps"><img src="https://pepy.tech/badge/easysweeps" alt="Downloads" height="18"></a>
-    <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" height="18"></a>
-    <a href="#contributors-"><img src="https://img.shields.io/badge/all_contributors-2-orange.svg" alt="All Contributors" height="18"></a>
-    <a href="https://yanivdorgalron.github.io/easysweeps/"><img src="https://img.shields.io/badge/docs-latest-blue.svg" alt="Documentation" height="18"></a>
+Maintained by **olivernyx**.
 
-  </p>
-
-# EasySweeps - A CLI tool for automating Weights & Biases sweeps across multiple GPUs.
-</div>
-
-## Watch EasySweeps quick usage video
-[![Watch the video](https://res.cloudinary.com/dd8ru7b57/image/upload/v1767300176/ez_thumb_peiopk.jpg)](https://res.cloudinary.com/dd8ru7b57/video/upload/v1767370989/ezsweeps_video_final_ijlmgr.mp4)
-
+- **Repo**: `https://github.com/OliverNyx/auto-wandb-sweeps.git`
 
 ## Why EasySweeps?
 
@@ -143,10 +130,7 @@ ez agent <sweep_id> --gpu-list 0 1 2
 
 ## Contributors ✨
 
-EasySweeps is built and maintained by:
-
-| [<img src="https://github.com/YanivDorGalron.png" width="100px;"/><br /><sub><b>Yaniv Galron</b></sub>](https://github.com/YanivDorGalron)<br />💻 🔌 | [<img src="https://github.com/rontohar1.png" width="100px;"/><br /><sub><b>Ron Tohar</b></sub>](https://github.com/rontohar1)<br />💻 🔌 |
-| :---: | :---: |
+Maintained by **olivernyx**.
 
 ## License
 
