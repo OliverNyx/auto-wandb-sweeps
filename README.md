@@ -10,7 +10,7 @@
 
 ## Demo
 
-<video src="https://res.cloudinary.com/dd8ru7b57/video/upload/v1767370989/ezsweeps_video_final_ijlmgr.mp4" controls playsinline width="100%">
+<video src="https://res.cloudinary.com/dd8ru7b57/video/upload/v1767370989/ezsweeps_video_final_ijlmgr.mp4" poster="https://res.cloudinary.com/dd8ru7b57/image/upload/v1767300176/ez_thumb_peiopk.jpg" controls playsinline width="100%">
   Your browser does not support embedded video. <a href="https://res.cloudinary.com/dd8ru7b57/video/upload/v1767370989/ezsweeps_video_final_ijlmgr.mp4">Open the demo video</a>.
 </video>
 
